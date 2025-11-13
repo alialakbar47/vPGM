@@ -1,0 +1,21 @@
+# Requirements for vPGM (Verbalized Probabilistic Graphical Modeling)
+# Based on arXiv:2406.05516v3
+
+# Core dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+
+# LLM Provider Options (install at least one)
+# For OpenAI (GPT models)
+openai>=1.0.0
+
+# For Google Gemini
+google-generativeai>=0.3.0
+
+# Optional but recommended
+python-dotenv>=1.0.0  # For managing environment variables
+
+# Installation instructions:
+# For OpenAI only:  pip install openai numpy scipy python-dotenv
+# For Gemini only:  pip install google-generativeai numpy scipy python-dotenv
+# For both:         pip install -r requirements.txt
